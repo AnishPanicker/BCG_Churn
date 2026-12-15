@@ -21,7 +21,7 @@ Metric Strategy:
 Recall is prioritized to minimize false negatives (missed churners).
 
 Tech Stack:
-Python, Pandas, scikit-learn, SQL (analysis), FastAPI (planned), Docker (planned), MLflow (planned)
+Python, Pandas, scikit-learn, SQL.
 
 Status:
 Baseline model completed. Deployment and MLOps integration in progress.
